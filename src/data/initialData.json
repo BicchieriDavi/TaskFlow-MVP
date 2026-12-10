@@ -1,0 +1,87 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "Portal institucional",
+      "description": "Reestruturação do portal e melhorias na experiência dos usuários.",
+      "color": "violet",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "name": "Aplicativo mobile",
+      "description": "Planejamento das funcionalidades e validação do protótipo mobile.",
+      "color": "blue",
+      "dueDate": "2027-01-12"
+    },
+    {
+      "id": 3,
+      "name": "Painel de indicadores",
+      "description": "Construção de uma visão centralizada dos indicadores da equipe.",
+      "color": "orange",
+      "dueDate": "2026-12-11"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Revisar a página inicial",
+      "description": "Validar os textos, links e a hierarquia visual da página inicial.",
+      "status": "done",
+      "priority": "high",
+      "projectId": 1,
+      "dueDate": "2026-12-04",
+      "assignee": "Você"
+    },
+    {
+      "id": 2,
+      "title": "Criar seção de serviços",
+      "description": "Organizar os serviços em cards com descrições objetivas.",
+      "status": "in_progress",
+      "priority": "high",
+      "projectId": 1,
+      "dueDate": "2026-12-10",
+      "assignee": "Você"
+    },
+    {
+      "id": 3,
+      "title": "Mapear fluxo de cadastro",
+      "description": "Documentar as etapas do primeiro acesso e cadastro.",
+      "status": "todo",
+      "priority": "medium",
+      "projectId": 2,
+      "dueDate": "2026-12-13",
+      "assignee": "Você"
+    },
+    {
+      "id": 4,
+      "title": "Validar protótipo",
+      "description": "Reunir feedbacks e registrar os ajustes necessários.",
+      "status": "todo",
+      "priority": "low",
+      "projectId": 2,
+      "dueDate": "2026-12-20",
+      "assignee": "Você"
+    },
+    {
+      "id": 5,
+      "title": "Ajustar navegação",
+      "description": "Revisar os caminhos principais e os estados ativos do menu.",
+      "status": "in_progress",
+      "priority": "medium",
+      "projectId": 1,
+      "dueDate": "2026-12-15",
+      "assignee": "Você"
+    },
+    {
+      "id": 6,
+      "title": "Conferir dados do painel",
+      "description": "Verificar consistência dos indicadores e rótulos.",
+      "status": "done",
+      "priority": "high",
+      "projectId": 3,
+      "dueDate": "2026-12-06",
+      "assignee": "Você"
+    }
+  ]
+}
