@@ -4,4 +4,23 @@
 @media(max-width:1100px){.sidebar{width:215px}.main-column{margin-left:215px}.main-content{padding:32px 25px}.topbar{padding:0 25px}.stats-grid{gap:10px}.stat-card{padding:15px}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){.sidebar{width:68px;padding:22px 10px}.brand{padding:0 7px}.brand>span,.workspace-label,.nav-link span,.help-card,.profile-copy,.online-dot{display:none}.side-nav{margin-top:45px}.nav-link{justify-content:center;padding:13px 0}.profile-row{justify-content:center;padding:15px 0 0}.main-column{margin-left:68px}.topbar{height:62px}.main-content{padding:27px 20px}.stats-grid{grid-template-columns:repeat(2,1fr)}.dashboard-grid{grid-template-columns:1fr}.overview-panel{display:grid;grid-template-columns:1fr 1fr;align-items:center}.overview-panel .panel-heading{grid-column:1/-1}.completion-ring{margin:0 auto}.progress-legend{padding:0 10px}.overview-link{grid-column:1/-1}.mini-project-grid{grid-template-columns:1fr}.mini-project{grid-template-columns:auto 1fr;align-items:center}.mini-project .progress-track{grid-column:1/-1}.mini-project>span{grid-column:2}.detail-layout{grid-template-columns:1fr}.detail-side{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.detail-side h3{width:100%;margin:0}.detail-side p{flex:1;margin:0}.detail-side .full-button{width:auto;margin:0}.today-label{display:none}}
 @media(max-width:560px){.topbar{padding:0 15px}.breadcrumb{display:none}.mobile-brand{display:flex;align-items:center;gap:8px;font:800 15px Manrope,sans-serif}.mobile-brand .brand-mark{width:27px;height:27px;border-radius:8px}.topbar-actions{gap:13px}.main-content{padding:24px 14px 40px}.page-heading{align-items:flex-start;flex-direction:column;margin-bottom:20px}.page-heading h1{font-size:23px}.page-heading-action{width:100%}.page-heading-action .button{width:100%}.stats-grid{gap:9px}.stat-card{min-height:130px;padding:13px}.stat-value{font-size:22px}.panel{padding:15px}.task-row{gap:8px}.task-priority{display:none}.task-date{font-size:8px}.task-status .badge{font-size:8px;padding:4px 6px}.task-main strong{font-size:10px}.dashboard-grid{gap:12px}.panel-heading h2{font-size:13px}.projects-grid{grid-template-columns:1fr}.filter-toolbar{flex-direction:column}.search-box{max-width:none}.filter-select select{flex:1}.list-summary span{display:none}.detail-info-grid{gap:15px}.project-detail-summary{flex-wrap:wrap}.project-summary-copy{min-width:calc(100% - 60px)}.project-deadline{border-left:0;border-top:1px solid #edf0f5;padding:12px 0 0;width:100%}.detail-side{align-items:stretch}.detail-side p{flex-basis:100%}.detail-side .full-button{flex:1}.form-grid{grid-template-columns:1fr}.confirm-modal,.form-modal{padding:21px}.toast{left:12px;right:12px;bottom:12px}.task-arrow{display:none}}
+
+.notifications{position:relative}
+.notifications-panel{position:absolute;right:-36px;top:42px;width:300px;background:#fff;border:1px solid #e8ebf1;border-radius:12px;box-shadow:0 16px 40px #1c293326;z-index:30;overflow:hidden}
+.notifications-heading{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #f0f2f6;font-size:12px;color:#344054}
+.notifications-heading span{min-width:22px;height:22px;border-radius:11px;background:#f0edff;color:#7658e8;display:grid;place-items:center;font-size:10px;font-weight:700}
+.notifications-list{max-height:320px;overflow:auto}
+.notification-item{display:flex;align-items:flex-start;gap:10px;padding:12px 16px;border-bottom:1px solid #f4f5f7}
+.notification-item:last-child{border-bottom:0}
+.notification-item:hover{background:#faf9ff}
+.notification-item div{display:grid;gap:4px;min-width:0}
+.notification-item strong{font-size:11px;color:#344054;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.notification-item div span{font-size:9px;color:#98a1af}
+.notification-status{width:8px;height:8px;border-radius:50%;background:#7658e8;flex:none;margin-top:3px}
+.notification-status.overdue{background:#ed6b75}
+.notifications-empty{padding:22px 16px;text-align:center;color:#98a1af;font-size:11px}
+
+@media(max-width:560px){
+  .notifications-panel{position:fixed;right:12px;top:64px;width:min(300px,calc(100vw - 24px))}
+}
  .profile-row{border:0;border-top:1px solid #293344;background:transparent;color:inherit;width:100%;text-align:left;cursor:pointer;font:inherit}.profile-row:focus-visible{outline:2px solid #a996ff;outline-offset:3px}

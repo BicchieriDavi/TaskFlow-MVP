@@ -51,7 +51,7 @@ export default function App () {
   return (
     <>
       <Routes>
-        <Route element={<AppLayout profileName={profileName} onProfileChange={setProfileName} />}>
+        <Route element={<AppLayout profileName={profileName} onProfileChange={setProfileName} tasks={tasks} />}>
           <Route path='/' element={<Dashboard tasks={tasks} projects={projects} profileName={profileName} />} />
           <Route path='/tarefas' element={<Tasks tasks={tasks} projects={projects} onAdd={addTask} onDelete={deleteTask} profileName={profileName} />} />
           <Route path='/tarefas/:id' element={<TaskDetails tasks={tasks} projects={projects} onUpdate={updateTask} onDelete={deleteTask} />} />

@@ -1,6 +1,6 @@
 import { CheckSquare, FolderKanban, LayoutDashboard, PanelLeftClose } from "lucide-react";
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import ProfileModal from "./ProfileModal";
 
 const links = [
@@ -15,10 +15,10 @@ export default function Sidebar({ profileName, onProfileChange }) {
 
   return (
     <aside className="sidebar">
-      <div className="brand">
+      <Link className="brand" to="/" aria-label="Ir para a página principal">
         <div className="brand-mark"><CheckSquare size={21} /></div>
         <span>task<span className="brand-accent">flow</span></span>
-      </div>
+      </Link>
       <div className="workspace-label">WORKSPACE</div>
       <nav className="side-nav" aria-label="Navegação principal">
         {links.map(({ to, label, icon: Icon, end }) => (
