@@ -22,7 +22,7 @@ export default function Sidebar({ profileName, onProfileChange }) {
       <div className="workspace-label">WORKSPACE</div>
       <nav className="side-nav" aria-label="Navegação principal">
         {links.map(({ to, label, icon: Icon, end }) => (
-          <NavLink key={to} to={to} end={end} className={({ isActive }) => `nav-link ${isActive ? "active" : ""}`}>
+          <NavLink key={to} to={to} end={end} title={label} aria-label={label} className={({ isActive }) => `nav-link ${isActive ? "active" : ""}`}>
             <Icon size={18} strokeWidth={1.9} /><span>{label}</span>
           </NavLink>
         ))}
